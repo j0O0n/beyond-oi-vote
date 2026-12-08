@@ -1,2 +1,2 @@
-/* Beyond OI 현장 만족도 조사 — 응답 수집 서버(Google Apps Script 웹앱) 주소 */
-window.SURVEY_API = 'https://script.google.com/macros/s/AKfycbzNCJ6b1jWSFly47VpdkSGrAdhu9IxXC1OLG8S-nSW_qR7_l7fV0LcvniV5UNzGF5XBcw/exec';
+// Beyond OI 현장 만족도 조사 - API 주소 (2026-12-08 재배포)
+window.SURVEY_API = 'https://script.google.com/macros/s/AKfycbxTDIHKN_4jRqJH8H571y0tFR8xjDErDqBwORAzk8p4cU3Eo3tEDGaemmCMS5YFyGwU5w/exec';
